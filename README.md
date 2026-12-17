@@ -2,6 +2,8 @@
 
 Versi ini berjalan di komputer sendiri melalui polling Telegram. **Tidak perlu webhook, domain, HTTPS publik, PHP, MySQL, atau file `.env`.**
 
+https://drive.google.com/file/d/1my4iWtnOpRbK6vg5UjAoK0zF7uGC-x7j/view?usp=sharing
+
 ## Persyaratan
 - Node.js **22.5 atau lebih baru** (disarankan Node.js 22 LTS atau 24 LTS).
 - Internet.
